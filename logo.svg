@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="mcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="mcWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#mcGrad)"/>
+  <circle cx="60" cy="60" r="44" fill="#FFFFFF" fill-opacity="0.12"/>
+  <path d="M60 92C60 92 28 73 28 49C28 37.5 37 29 48 29C54.2 29 59 32 60 35.5C61 32 65.8 29 72 29C83 29 92 37.5 92 49C92 73 60 92 60 92Z" fill="#FFFFFF"/>
+  <circle cx="53" cy="51" r="6" fill="url(#mcGrad)"/>
+  <path d="M42 71C42 64 47 59 53 59C59 59 64 64 64 71" fill="url(#mcGrad)"/>
+  <circle cx="71" cy="57" r="4.5" fill="url(#mcWarm)"/>
+  <path d="M64 71C64 66 67 63 71 63C75 63 78 66 78 71" fill="url(#mcWarm)"/>
+</svg>
